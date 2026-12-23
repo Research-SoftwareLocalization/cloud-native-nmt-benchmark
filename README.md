@@ -1,4 +1,4 @@
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24270498.svg)](https://doi.org/10.5281/zenodo.24270498)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25572724.svg)](https://doi.org/10.5281/zenodo.25572724)
 
 # Benchmarking Neural Machine Translation for Cloud-Native Software Localization Pipelines
 
