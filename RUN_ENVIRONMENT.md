@@ -24,9 +24,10 @@
 - Python: 3.13.15
 - torch: 2.11.0+cu128
 - transformers: 5.16.1
-- Model: facebook/nllb-200-distilled-600M
+- Model: facebook/nllb-200-distilled-1.3B
 - Batch size: 32
 - Decoding: greedy (num_beams=1, model default)
+- Max generated tokens: 256
 - Tokenizer input truncation: max_length=512
 - Source strings: 10,228 (data/source/en.txt)
 - Target languages (12): hi, ar, bn, de, es, fr, ja, mr, pa, ta, te, zh
