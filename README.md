@@ -21,7 +21,7 @@ This study benchmarks four alternative NMT systems (one commercial: Microsoft Tr
 | --- | --- | --- | --- |
 | Google Translate | Commercial | **Baseline** | All 12 language pairs |
 | Microsoft Translator | Commercial | Evaluated | All 12 language pairs |
-| NLLB-200 (`facebook/nllb-200-distilled-600M`) | Open-source | Evaluated | All 12 language pairs |
+| NLLB-200 (`facebook/nllb-200-distilled-1.3B`) | Open-source | Evaluated | All 12 language pairs |
 | MADLAD-400 (`google/madlad400-3b-mt`) | Open-source | Evaluated | All 12 language pairs |
 | IndicTrans2 (`ai4bharat/indictrans2-en-indic-1B`) | Open-source | Evaluated | 6 Indic language pairs |
 
