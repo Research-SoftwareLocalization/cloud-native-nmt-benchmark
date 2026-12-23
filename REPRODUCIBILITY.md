@@ -21,7 +21,7 @@ hi, ar, bn, de, es, fr, ja, mr, pa, ta, te, zh
 | System | Type | Model / Method | Run date | Reproducible? |
 | --- | --- | --- | --- | --- |
 | Google Translate (baseline) | Commercial | GOOGLETRANSLATE(), Google Sheets | 3 Sep 2026 | No (server-side model changes) |
-| NLLB-200 | Open | facebook/nllb-200-distilled-600M (transformers 5.16.1) | 5 Sep 2026 | Yes (deterministic, greedy) |
+| NLLB-200 | Open | facebook/nllb-200-distilled-1.3B (transformers 5.16.1) | 5 Sep 2026 | Yes (deterministic, greedy) |
 | IndicTrans2 | Open | ai4bharat/indictrans2-en-indic-1B (transformers 4.46.1, gated) | 5 Sep 2026 | Yes (deterministic, greedy) |
 | MADLAD-400 | Open | google/madlad400-3b-mt (FP16) | 17 Sep 2026 | Yes (deterministic, greedy) |
 | Microsoft Translator | Commercial | Azure AI Translator API v3.0 | 6 Sep 2026 | No (server-side model changes) |
