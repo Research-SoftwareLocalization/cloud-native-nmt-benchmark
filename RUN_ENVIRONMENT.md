@@ -63,7 +63,7 @@
 
 ## Metric Computation Run
 
-- Date of run: 8 September 2026
+- Date of run: 18 September 2026
 - Platform: Lightning AI Studio, GPU (NVIDIA)
 - Python: 3.12 (Lightning cloudspace environment)
 - Pinned dependencies: requirements-metrics.txt
