@@ -77,8 +77,6 @@ cloud-native-nmt-benchmark/
 ├── figures/                           # Generated publication figures
 ├── scripts/                           # Translation, evaluation, and analysis scripts
 ├── nmt_benchmarking_pipeline.ipynb    # Interactive execution notebook
-├── main.tex                           # LaTeX manuscript source
-└── main.pdf                           # Compiled manuscript PDF
 ```
 
 ## Dataset
